@@ -1,0 +1,94 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "AntiPlagiarism.Analysis.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/AntiPlagiarism.Analysis.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AntiPlagiarism.Analysis.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AntiPlagiarism.Analysis.Domain/1.0.0": {
+      "type": "project",
+      "path": "../AntiPlagiarism.Analysis.Domain/AntiPlagiarism.Analysis.Domain.csproj",
+      "msbuildProject": "../AntiPlagiarism.Analysis.Domain/AntiPlagiarism.Analysis.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "AntiPlagiarism.Analysis.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/Users/gleb/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/gleb/Downloads/HSEAntiPlagiarismSystem-main/Analysis/AntiPlagiarism.Analysis.Application/AntiPlagiarism.Analysis.Application.csproj",
+      "projectName": "AntiPlagiarism.Analysis.Application",
+      "projectPath": "/Users/gleb/Downloads/HSEAntiPlagiarismSystem-main/Analysis/AntiPlagiarism.Analysis.Application/AntiPlagiarism.Analysis.Application.csproj",
+      "packagesPath": "/Users/gleb/.nuget/packages/",
+      "outputPath": "/Users/gleb/Downloads/HSEAntiPlagiarismSystem-main/Analysis/AntiPlagiarism.Analysis.Application/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/gleb/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "/Users/gleb/Downloads/HSEAntiPlagiarismSystem-main/Analysis/AntiPlagiarism.Analysis.Domain/AntiPlagiarism.Analysis.Domain.csproj": {
+              "projectPath": "/Users/gleb/Downloads/HSEAntiPlagiarismSystem-main/Analysis/AntiPlagiarism.Analysis.Domain/AntiPlagiarism.Analysis.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.403/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "ngcZ5Mj678g=",
+  "success": true,
+  "projectFilePath": "/Users/gleb/Downloads/HSEAntiPlagiarismSystem-main/Analysis/AntiPlagiarism.Analysis.Infrastructure/AntiPlagiarism.Analysis.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/Users/gleb/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.0/microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512",
+    "/Users/gleb/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.0/microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
